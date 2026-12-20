@@ -1,0 +1,17 @@
+{
+  "name": "Electricidad, Fasores y CA",
+  "short_name": "Fasores CA",
+  "description": "Laboratorio interactivo de corriente alterna monofásica y trifásica basado en Electrotecnia de Pablo Alcalde San Miguel (Caps. 12-15).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6F3EC",
+  "theme_color": "#1C1917",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
